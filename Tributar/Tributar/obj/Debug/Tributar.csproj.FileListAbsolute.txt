@@ -1,0 +1,7 @@
+C:\Users\migue\OneDrive\Escritorio\Tributar\Tributar\bin\Debug\Tributar.exe.config
+C:\Users\migue\OneDrive\Escritorio\Tributar\Tributar\bin\Debug\Tributar.exe
+C:\Users\migue\OneDrive\Escritorio\Tributar\Tributar\bin\Debug\Tributar.pdb
+C:\Users\migue\OneDrive\Escritorio\Tributar\Tributar\obj\Debug\Tributar.csproj.AssemblyReference.cache
+C:\Users\migue\OneDrive\Escritorio\Tributar\Tributar\obj\Debug\Tributar.csproj.CoreCompileInputs.cache
+C:\Users\migue\OneDrive\Escritorio\Tributar\Tributar\obj\Debug\Tributar.exe
+C:\Users\migue\OneDrive\Escritorio\Tributar\Tributar\obj\Debug\Tributar.pdb
